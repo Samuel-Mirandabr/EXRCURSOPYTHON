@@ -4,16 +4,24 @@ def sistema_votação():
     votosB = 0
     votos_brancos = 0
 
-    print("----INICIO DA VOTAÇÃO----")
+    print("----INICIO DA VOTAÇÃO----\n")
 
     for i in range(1, 6):
         print("Aluno ", i, "Digite seu voto: ")
         print(" 1 - Candidato A")
         print(" 2 - Candidato B")
         print(" 0 - Voto branco")
-        voto = int(input("Seu voto: "))
-        while voto < 0 or voto > 2:
-            voto = int(input("Voto inválido! Digite 1, 2 ou 0: "))
+
+        while True:
+            try:
+                voto = int(input("Seu voto: "))
+                if voto < 0 or voto > 2:
+
+                    print("Número inválido! Digite 0, 1 ou 2")
+                else:
+                    break
+            except ValueError:
+                print("Digite apenas núemros!")
 
         if voto == 1:
             votosA += 1
@@ -27,11 +35,11 @@ def sistema_votação():
             votos_brancos += 1
             print("Voto branco registrado!")
 
-    print("====RESULTADO====")
+    print("\n====RESULTADO====")
     print(f"Candidato A : {votosA} voto(s)")
     print(f"Candidato B : {votosB} voto(s)")
     print(f"Votos brancos: {votos_brancos} votos(s)")
-    print("-----------RESULTADO-----------")
+    print("-----------VENCEDOR-----------\n")
 
     if votosA > votosB:
         print("VENCERDOR: Candidata A!")
@@ -42,4 +50,4 @@ def sistema_votação():
     else:
         print("EMPATE ENTRE OS CANDIDATOS!")
 
-sistema_votação()        
+sistema_votação()
