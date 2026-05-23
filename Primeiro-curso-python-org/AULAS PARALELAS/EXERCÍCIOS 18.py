@@ -3,7 +3,6 @@ votosB = 0
 votos_brancos = 0
 def sistema_votação():
     global votosA, votosB, votos_brancos
-
     print("----INICIO DA VOTAÇÃO----\n")
     print("Digite seu voto: ")
     print(" 1 - Bolsonaro")
