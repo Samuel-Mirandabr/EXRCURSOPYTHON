@@ -19,7 +19,6 @@ def sistema_votação():
                         print("Digite apenas números!")
     if voto == 1:
                 votosA += 1
-               
     elif voto == 2:
                 votosB += 1
                 print("Voto para o Lula registrado!")
@@ -77,7 +76,7 @@ def resultado():
         print("EMPATE ENTRE OS CANDIDATOS!")
 print("Bem vindo as eleições de 2026!")
 print("Os candidatos desse ano são Lula e Bolsonaro!")
-resposta = input("Você deseja votar? (s/n)")
+resposta = input("Você deseja votar? (s/n): ")
 if resposta == 'n' or resposta == 'N':
     print("Tudo bem, te vejo nas proxímas eleições!")
 else:
