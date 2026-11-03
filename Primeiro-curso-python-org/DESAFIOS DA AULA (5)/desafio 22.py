@@ -1,3 +1,4 @@
+# Calcula seno, cosseno e tangente de um ângulo.
 import math
 
 def calcular_trigonometria():

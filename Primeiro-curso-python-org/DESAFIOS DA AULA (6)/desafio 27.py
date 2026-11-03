@@ -1,3 +1,4 @@
+# Adivinha um número aleatório entre zero e cinco.
 import random
 
 numero_secreto = random.randint(0, 5)

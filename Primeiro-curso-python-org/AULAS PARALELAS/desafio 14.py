@@ -1,3 +1,4 @@
+# Calcula o tempo estimado para pedreiros terminarem uma casa.
 pedreiros = int(input("Qual a quantidade de pedreiros: "))
 tempo = 576 / pedreiros
 

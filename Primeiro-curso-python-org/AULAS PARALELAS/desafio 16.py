@@ -1,3 +1,4 @@
+# Registra votos de cinco alunos e informa o resultado da votação.
 def sistema_votação():
 
     votosA = 0

@@ -1,3 +1,4 @@
+# Calcula a hipotenusa de um triângulo retângulo.
 import math
 cateto1 = float(input('Digite o comprimeto, em metros, do cateto oposto:'))
 cateto2 = float(input('Digite o comprimento, em metros, do cateto adjacente:'))

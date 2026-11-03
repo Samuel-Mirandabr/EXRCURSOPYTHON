@@ -1,3 +1,4 @@
+# Faz cadastro de eleitor, registra um voto e mostra o resultado da eleição.
 votosA = 0
 votosB = 0
 votos_brancos = 0

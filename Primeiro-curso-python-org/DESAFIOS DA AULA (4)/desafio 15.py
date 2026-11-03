@@ -1,3 +1,4 @@
+# Analisa um nome completo e informa letras e primeiro nome.
 nome = str(input('Digite seu nome completo: ')).strip()
 print('Analisando seu nome...')
 print(f'Ele em maiúsculo fica: {nome.upper()}')

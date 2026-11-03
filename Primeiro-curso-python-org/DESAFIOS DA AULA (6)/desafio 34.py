@@ -1,3 +1,4 @@
+# Verifica se três segmentos podem formar um triângulo.
 print("Informe três retas: ")
 r1 = float(input("1ª reta: "))
 r2 = float(input("2ª reta: "))

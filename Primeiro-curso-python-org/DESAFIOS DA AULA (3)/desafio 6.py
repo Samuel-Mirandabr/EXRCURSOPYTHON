@@ -1,3 +1,4 @@
+# Converte uma medida em metros para outras unidades.
 d = float(input('Digite uma distância em metros:'))
 km = d / 1000
 hm = d / 100

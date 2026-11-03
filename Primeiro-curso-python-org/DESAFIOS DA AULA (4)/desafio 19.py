@@ -1,3 +1,4 @@
+# Separa e mostra os algarismos de um número.
 numero = int(input('Digite um número: '))
 u = numero // 1 % 10
 d = numero // 10 % 10

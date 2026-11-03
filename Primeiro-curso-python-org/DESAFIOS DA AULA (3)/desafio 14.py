@@ -1,3 +1,4 @@
+# Arredonda um número real para baixo.
 preço = float(input('Qual o preço do seu produto?:'))
 desconto = preço * (5 / 100)
 preço_desconto = preço - desconto

@@ -1,3 +1,4 @@
+# Sorteia um aluno entre cinco nomes.
 import random
 aluno1 = input ('Qual o nome do promeiro aluno?: ')
 aluno2 = input ('Qual o nome do segundo aluno?: ')

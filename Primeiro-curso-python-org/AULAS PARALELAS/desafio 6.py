@@ -1,3 +1,4 @@
+# Estima quantas pessoas comuns e estudantes embarcaram com base no lucro.
 lucro = int(input("Qual o lucro do dia: R$"))
 preço = int(input("Qual o preço da passagem nesse dia: "))
 

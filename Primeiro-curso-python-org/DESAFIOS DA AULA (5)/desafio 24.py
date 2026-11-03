@@ -1,3 +1,4 @@
+# Toca um arquivo de música usando pygame.
 import pygame
 pygame.init()
 pygame.mixer.music.load('piloto.mp3')

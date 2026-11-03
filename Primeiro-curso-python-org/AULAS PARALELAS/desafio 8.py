@@ -1,3 +1,4 @@
+# Calcula gorjeta e divide a conta entre as pessoas.
 def calcular_gorjeta(valor, percentual):
     return valor * (percentual / 100)
 def dividir_conta(total, pessoas):

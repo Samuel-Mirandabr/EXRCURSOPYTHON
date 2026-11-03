@@ -1,3 +1,4 @@
+# Calcula o aumento salarial conforme a faixa de salário.
 salario = float(input("Informe seu salário: "))
 aumento1 = salario * 0.10
 aumento2 = salario * 0.15

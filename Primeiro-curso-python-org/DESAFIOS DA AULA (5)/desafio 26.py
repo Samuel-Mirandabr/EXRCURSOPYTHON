@@ -1,3 +1,4 @@
+# Sorteia a ordem de apresentação de quatro alunos.
 import random
 aluno1 = str(input ('Qual o nome do promeiro aluno?: '))
 aluno2 = str(input ('Qual o nome do segundo aluno?: '))

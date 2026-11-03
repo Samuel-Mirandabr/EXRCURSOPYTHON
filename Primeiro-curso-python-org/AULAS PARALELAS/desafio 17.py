@@ -1,3 +1,4 @@
+# Faz três perguntas de verdadeiro ou falso e mostra as respostas.
 print("O Brasil é o mais populacional do mundo")
 resposta1 = input("Sua resposta (F/V): ").strip().lower()
 

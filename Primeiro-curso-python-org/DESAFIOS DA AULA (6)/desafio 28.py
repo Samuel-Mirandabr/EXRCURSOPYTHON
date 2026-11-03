@@ -1,3 +1,4 @@
+# Calcula multa para carros acima do limite de velocidade.
 Velocidade = float(input("Qual a velocidade do carro em Km/h? : "))
 multa = (Velocidade - 80) * 7
 if Velocidade > 80:

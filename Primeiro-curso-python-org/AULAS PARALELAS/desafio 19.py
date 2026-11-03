@@ -1,3 +1,4 @@
+# Realiza operações de soma, subtração, multiplicação ou divisão.
 numero_um = int(input("Digite um número: "))
 descobrir_ope = input("Digite a operação que deseja realizar: +, -, *, /: ")
 if descobrir_ope == "+":

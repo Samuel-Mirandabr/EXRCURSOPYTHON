@@ -1,3 +1,4 @@
+# Verifica condições básicas para a pessoa poder doar sangue.
 def descobrir():
     idade = int(input("\nQual a sua idade: "))
     print(idade)

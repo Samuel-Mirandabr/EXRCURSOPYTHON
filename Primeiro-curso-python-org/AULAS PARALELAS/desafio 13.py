@@ -1,3 +1,4 @@
+# Verifica se a pessoa é maior de idade.
 idade = int(input("Qual a sua idade: "))
 
 if idade < 18:

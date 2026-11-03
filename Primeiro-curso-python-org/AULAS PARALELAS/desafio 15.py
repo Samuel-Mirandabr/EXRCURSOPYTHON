@@ -1,3 +1,4 @@
+# Soma três preços e calcula o valor com desconto de 20%.
 valor1 = int(input("Qual o preço do 1ª produto: R$"))
 valor2 = int(input("Qual o preço do 2ª produto: R$"))
 valor3 = int(input("Qual o preço do 3ª produto: R$"))

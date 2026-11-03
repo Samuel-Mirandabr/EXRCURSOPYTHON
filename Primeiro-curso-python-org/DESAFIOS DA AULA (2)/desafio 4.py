@@ -1,3 +1,4 @@
+# Analisa o tipo de dado e as características do texto digitado.
 msg = input('Digite algo:')
 print ('O tipo primitivo desse valor é', type (msg))
 print ('Só tem espaços?', msg.isspace())

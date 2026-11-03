@@ -1,3 +1,4 @@
+# Calcula o custo de um terreno pela área e pelo preço por metro quadrado.
 largura = float(input("Qual a larguta do terreno (em metros): "))
 comprimento = float(input("Qual o comprimento do terreno (em metros): "))
 

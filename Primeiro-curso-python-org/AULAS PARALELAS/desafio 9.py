@@ -1,3 +1,4 @@
+# Calcula o novo salário após um aumento percentual.
 def descobrir_salario():
 
     salario = int(input("Qual o seu salário: "))

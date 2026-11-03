@@ -1,3 +1,4 @@
+# Calcula o preço de uma viagem conforme a distância.
 kilometros = float(input("Quantos kilometros tem sua viagem: "))
 preço1 = kilometros * 0.50
 preço2 = kilometros * 0.45

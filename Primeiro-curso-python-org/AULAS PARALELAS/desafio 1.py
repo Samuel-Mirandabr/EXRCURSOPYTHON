@@ -1,3 +1,4 @@
+# Calcula a média de quatro notas, valida os valores e informa a situação do aluno.
 def calcular_media(notas):
     return sum(notas) / len(notas)
 def obter_notas():
